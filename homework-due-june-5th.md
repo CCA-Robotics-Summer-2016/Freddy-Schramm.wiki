@@ -87,3 +87,23 @@ I learned that functions are easy because they reuse code instead of having more
 
 I am still slightly confused on the definition of a function. I don't know if I have it down properly.
 What can functions be used for?
+
+
+
+
+Stepper
+
+I learned that steppers are a hybrid of DC and servo motors, best put.
+I learned that not all stepper motors turn based on degrees.
+
+
+What is the best way to utilize these motors ?
+When do we decide to use a stepper or a servo?
+
+
+Servo
+I learned how Servos are different that steppers
+I learned that servos can be programed to be more useful than dc motors.
+
+What are the inner workings of a servo?
+I am still confused on how the "pulses" work.
