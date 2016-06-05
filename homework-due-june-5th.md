@@ -36,6 +36,41 @@ How sensitive can these types of resistors get?
 Temperature Sensor
 
 I learned that a temperature sensor does not have the inner workings of a thermometer.
+I learned that they are smaller than I previously thought
 
 What does it mean to amplify the voltage change? 
 How do many of these sensors interfere with one another?
+
+
+Tilt Sensors
+
+I learned that modern Tilt sensors are made from 3 rolling balls inside of a cylinder.
+I learned that We once used mercury ( although not sure how it worked) for tilt sensors.
+
+I am still confused on how the insides of the tilt sensor make it work.
+Is there a big difference between how the mercury and rolling ball sensors work?
+
+
+Pir Motion sensor.
+
+I learned that motion sensors like these do not use cameras, but detect Infrared Radiation.
+I learned that thee sensor is more complicated than just a simple plug in sensor that we have been learning.
+
+How far can the $10 sensors detect motion?
+Are these pretty complicated to utilize in a program?
+
+
+Thermocouple
+
+I learned that this is probably the simplest sensor out there.
+I learned that Thermocouples have a wider range of temperature than temperature sensors.
+
+Are thermocouples more accurate than a temperature sensor?
+How do the wires measure temperature?
+
+
+IR Detector
+
+I learned that IR Receivers detect incoming Infrared light
+
+
