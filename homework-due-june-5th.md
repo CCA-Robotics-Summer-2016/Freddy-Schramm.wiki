@@ -6,10 +6,14 @@ The only problem that came up was that the robot was not responding to the level
 
 
 
+Testing distance measuring sensor.
+Nothing went wrong I followed the directions and had no problems. The serial port read the distance of the objects i put in front of it in cm.
+
+
 
 FSR
 
-I'm interested to know that a fsr is baciscly an open cirut when no force is applied.
+I'm interested to know that a fsr is basically an open circuit when no force is applied.
 
 The only problem I found with my LSR robot was that the robot was only going in one direction . I checked the hardware to make sure everything was plugged in. I noticed I had a different resistor other than a 10 k on one of the LSR. I switched the resistor with the other resistor, and if this was the only problem, the motors should reverse directions, which they did.
 
