@@ -68,9 +68,22 @@ I learned that Thermocouples have a wider range of temperature than temperature 
 Are thermocouples more accurate than a temperature sensor?
 How do the wires measure temperature?
 
-
 IR Detector
 
 I learned that IR Receivers detect incoming Infrared light
+I learned they detect frequency as well
+
+How do they only detect IR light?
+How well do these work in the presence of visual light?
 
 
+
+
+
+ARDUINO Function
+
+I learned that a function performs independently from a the set code.
+I learned that functions are easy because they reuse code instead of having more code written.
+
+I am still slightly confused on the definition of a function. I don't know if I have it down properly.
+What can functions be used for?
