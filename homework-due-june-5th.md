@@ -4,7 +4,7 @@ Robot
 The only problem that came up was that the robot was not responding to the levels of light and would only go one direction. I checked my hardware first, all my wires were plugged in. Before I went to go look at my sketch I found that I had a higher resistor than 10k on one of my light sensors. To see if this was the problem. I switched it with the resistor from the other light sensor and vise versa. If that was the only problem, the motors should have reversed. I turned on the robot and the motors reversed. I planned on grabbing a 10 k resistor from class early Monday to film the robot.
 
 
-
+[Robot test video link](https://www.youtube.com/watch?v=c_oOHdb7X5M)
 
 Testing distance measuring sensor.
 Nothing went wrong I followed the directions and had no problems. The serial port read the distance of the objects i put in front of it in cm.
