@@ -1,0 +1,67 @@
+I started by trying to combine code from the distance measure sensor tutorial and my motor drive tutorial.
+
+First I dragged all the constant ints for the motor pins in before the setup, and I did the same with the constant ints for the sensor. I did the same for setup.
+
+
+// Control pins for the right half of the H-bridge
+const int enable2 = 9; // PWM pin for speed control
+const int in3 = 8;
+const int in4 = 7;
+
+//other half
+const int enable1 = 6; // PWM pin for speed control
+const int in1 = 4;
+const int in2 = 2;
+
+// sonic measure
+const int trigPin = 12;
+const int echoPin = 11;
+
+void setup() {
+  
+ Serial.begin (9600);
+  pinMode(trigPin, OUTPUT);
+  pinMode(echoPin, INPUT);
+
+ // motors
+ pinMode( enable1, OUTPUT);
+  pinMode( in1, OUTPUT);
+  pinMode( in2, OUTPUT);
+ 
+  pinMode( enable2, OUTPUT);
+  pinMode( in3, OUTPUT);
+  pinMode( in4, OUTPUT);
+  Serial.begin(9600);
+  analogWrite (enable1, 200);
+  analogWrite (enable2, 200);
+
+}
+
+When I got to void loop I put in the first part of code for the sensor because I figured that would need to be on first before the motor gets going. 
+
+digitalWrite(trigPin, LOW); 
+  delayMicroseconds(2); // low for 2 microseconds
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10); // high for 10 microseconds
+  digitalWrite(trigPin, LOW);
+  duration = pulseIn(echoPin, HIGH); // measure the time to the echo
+  distance = (duration/2) / 29.1;  // calculate the distance in cm
+
+I put an if statement to turn the motor to the left if something is 20 cm in front of it. Here is where I ran into some problems I could not quite figure out how to have the senor recalculate which would be the most distance. 
+
+
+  if (distance >= 20 || distance <= 0){
+  // motors left
+  digitalWrite (in1, HIGH);
+    digitalWrite (in2, LOW);
+ delay (200);
+//Motors left
+    digitalWrite (in3, HIGH);
+    digitalWrite (in4, LOW);
+    delay (200);
+    
+    
+  }
+
+At this point I wanted to test my robots hardware to see what would happen, but I realized I left my USB cord at class. Out of frustration, I decided to wait until the next day
+y to test the robots hardware, and instead try and focus on the code for now.
