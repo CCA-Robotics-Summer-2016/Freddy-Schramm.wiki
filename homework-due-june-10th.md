@@ -63,5 +63,17 @@ I put an if statement to turn the motor to the left if something is 20 cm in fro
     
   }
 
-At this point I wanted to test my robots hardware to see what would happen, but I realized I left my USB cord at class. Out of frustration, I decided to wait until the next day
-y to test the robots hardware, and instead try and focus on the code for now.
+At this point I wanted to test my robots hardware to see what would happen, but I realized I left my USB cord at class. Out of frustration, I decided to wait until the next day to test the robots hardware, and instead try and focus on the code for now.
+
+I figured since I cant figure out how it can decide which distance is greatest between two, I would make it just keep turning and advancing to a distance greater than 20 cm so I wrote this code.
+
+
+if (distance > 20){  digitalWrite (in1, HIGH);
+    digitalWrite (in2, LOW);
+ delay (200);
+//Motors left
+    digitalWrite (in3, HIGH);
+    digitalWrite (in4, LOW);
+    delay (200);}
+
+This is just a way for me to test it tomorrow if my theory works, and can get some one on one help with other instructors.
