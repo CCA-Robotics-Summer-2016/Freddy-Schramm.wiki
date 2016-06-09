@@ -77,3 +77,5 @@ if (distance > 20){  digitalWrite (in1, HIGH);
     delay (200);}
 
 This is just a way for me to test it tomorrow if my theory works, and can get some one on one help with other instructors.
+
+I plugged in my bot with my program and the problem I had come up was that it would just nudge back and forth constantly. No matter how close something was to the sensor. At first I adjusted the sensor to detect things farther away to see if that was the problem but it was not. Then I changed the > symbol to < , thinking it was just a problem with greater than or less than, it was not.
