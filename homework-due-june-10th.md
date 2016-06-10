@@ -79,3 +79,8 @@ if (distance > 20){  digitalWrite (in1, HIGH);
 This is just a way for me to test it tomorrow if my theory works, and can get some one on one help with other instructors.
 
 I plugged in my bot with my program and the problem I had come up was that it would just nudge back and forth constantly. No matter how close something was to the sensor. At first I adjusted the sensor to detect things farther away to see if that was the problem but it was not. Then I changed the > symbol to < , thinking it was just a problem with greater than or less than, it was not.
+
+I then realized I might have some code missing that was from the original ping code, I left out if (distance = 20 || distance <= 0), thinking that Might for some reason unknown to me affect the performance. I placed that in the if statement and it did nothing.
+
+
+I started noticing that the motors were moving an a pattern, no matter what came in front of the sensor. I felt that the motors must not even be receiving the sensor signals and must be jut running through a loop so I double checked that part of the code.
