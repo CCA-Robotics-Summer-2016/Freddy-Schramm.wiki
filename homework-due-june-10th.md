@@ -91,3 +91,5 @@ That part seemed to be alright, I wanted to run the program that tests the sonic
 I looked back at both of my if statements and I realized I had them both set for , If > than 20. I changed one to < hoping this would solve the problem, then tested my motors and they went forward when nothing was within 20 cm of it, but when I placed an object closer, it nudged back and forth again.
 
 I looked back in my original code, And realized I did not put an "else" before my second function. I did this and the motor reveres without nudging.
+
+I placed a function in to make the robot turn left and right for 1 second in each direction, now the problem was to make it chose a direction to go into. I added a function within the function stating that if the  distance was greater than 20+10, go forward. if not, it would continue to turn unless it found a distance greater than 28.
