@@ -84,3 +84,8 @@ I then realized I might have some code missing that was from the original ping c
 
 
 I started noticing that the motors were moving an a pattern, no matter what came in front of the sensor. I felt that the motors must not even be receiving the sensor signals and must be jut running through a loop so I double checked that part of the code.
+
+That part seemed to be alright, I wanted to run the program that tests the sonic Distance sensor to see what kind of readings I was getting from it. I uploaded the program and opened the serial monitor. The code was transferring just fine.
+
+
+I looked back at both of my if statements and I realized I had them both set for , If > than 20. I changed one to < hoping this would solve the problem, then tested my motors and they went forward when nothing was within 20 cm of it, but when I placed an object closer, it nudged back and forth again.
