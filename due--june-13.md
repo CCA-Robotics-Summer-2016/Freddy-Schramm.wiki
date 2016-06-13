@@ -240,24 +240,24 @@ void loop() {
     digitalWrite (in3, LOW);
     digitalWrite (in4, HIGH);
     delay (200);
-  }
+    }
  
   
   
   
   
   
-  // working on light sensor.
+    // working on light sensor here
   
   
-  if (distance <= 200 || distance >= 50) {
+    if (distance <= 200 || distance >= 50) {
 
 
-    //checl light sensors
+    //check light sensors
   
 
  
- if (analogRead (leftLDR) > analogRead (rightLDR) ) {
+    if (analogRead (leftLDR) > analogRead (rightLDR) ) {
     // Left motor reverse
     digitalWrite (in1, LOW);
     digitalWrite (in2, HIGH);
@@ -265,9 +265,9 @@ void loop() {
     // Right motor forward
     digitalWrite (in3, HIGH);
     digitalWrite (in4, LOW);
-  } 
+   } 
   
-  else {
+    else {
     // Left motor forward
     digitalWrite (in1, HIGH);
     digitalWrite (in2, LOW);
@@ -276,11 +276,11 @@ void loop() {
     digitalWrite (in3, LOW);
     digitalWrite (in4, HIGH);
   }
-}
+  }
 
   
   
-  if (distance < 200 || distance > 50) {
+    if (distance < 200 || distance > 50) {
   
 
     // Action 1 check light sensors
