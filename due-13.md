@@ -1,3 +1,11 @@
+
+
+Questions. I am wondering how to go about ordering your program based on what you want it to do. I know some parts of code don't matter whether their in order or not but I would like to know what those would be.
+
+
+
+
+
 I started out trying to figure out where to place my light sensor code in the code from the last class. I figured that I will 
  write a=this statement.
 
