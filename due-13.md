@@ -115,3 +115,6 @@ I asked Dena About this error and she told me she has never seen it before. I en
     
  
 }}}
+
+
+The next problem that rose up was wiring. For some reason many of the wires were switched to different pins. This was something i noticed when I could not get the robot to start. I reorganized the wires to the proper pins.
