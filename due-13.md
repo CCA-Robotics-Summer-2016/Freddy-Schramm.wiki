@@ -76,4 +76,7 @@ I had a hard time figuring out how to go about writing up the code so I spoke wi
       delay (200);
     }
 
-the problems I ran into the most was that the code would not go through for unknown errors in the code. I replaced all of the highlighted areas in red and they still would not go through.
+the problems I ran into the most was that the code would not go through for unknown errors in the code. I replaced all of the highlighted areas in red and they still would not go through. The error was " iso c++ forbids comparison between pointer and integer[ -fpermissive]"
+
+
+I asked Dena About this error and she told me she has never seen it before. 
