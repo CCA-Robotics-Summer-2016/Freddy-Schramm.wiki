@@ -295,7 +295,7 @@ void loop() {
     digitalWrite (in4, LOW);
  
   
-  } else if ((analogRead (leftLDR) < analogRead (rightLDR) )) {
+    } else if ((analogRead (leftLDR) < analogRead (rightLDR) )) {
     // Left motor forward
     digitalWrite (in1, HIGH);
     digitalWrite (in2, LOW);
