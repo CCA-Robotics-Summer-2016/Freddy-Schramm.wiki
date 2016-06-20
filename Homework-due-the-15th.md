@@ -11,3 +11,5 @@ I found out I had to start by just  serial printing the highest reading by writi
 
 then I needed to move onto printing the even numbers. I did some online research and looked at the example codes on github to figure out how to do this in a forloop and eventually found a clear answer. Now that I looked this up I should have no problem replicating a similar code in the future.
 
+
+After reviewing the scematic of the old setup requiering a 5 volt battery. I noticed the H bridge was connected to the arduino power supply and the Motor power supply. I was not sure If it would fry anything If i use a 12 volt battery So decided the best cource of action would be to use a capacitor just in case. Not knowing where to place It in particular. I decided to ask andy, who said I should most likely ask Dena.
