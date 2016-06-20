@@ -9,10 +9,15 @@ After reviewing the schematic of the old setup requiring a 5 volt battery. I not
 
 I asked Dena and placed a capacitor on the robot, however this did not make the robot start. I took the capacitor off and the robot started to move.
 
+The robot was moving and reacting to the obstacles fine for a minute, then slowed down.
 
 I tested out the robot with the new moters and everything moved extremely slow.  I double checked the schematic to make sure no wire was going anywhere It shouldn't to see if that might be the problem but that was not the case.
 
+
+
 I then changed the delay to test if if would effect the speed of these moters since they are more powerful. Neither increasing or decreasing the delay had any effect.
+
+I wanted to test the battery so I directly hooked one moter up to it. The motor moved faster than it did before, but then quickly stopped. I tried this again and again but the moter would not go, the battery had just run out of power.
 
 
 
