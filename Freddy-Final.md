@@ -17,3 +17,11 @@ switched wires from other moter to non working, it worked, moter not broken, che
 looked at program, it all corrisponed to wiering. 
 
 uploaded old program to test h bridge with all the right pins, still not working.
+
+
+motors stopped working, arduino battery died.
+
+talked to michael, installed new h bridge.
+
+
+new h bridge dint work. Tried to follow wires, everything was hooked up, switched moter input, was in wrong side.
