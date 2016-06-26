@@ -1,5 +1,9 @@
 Problem
 
+I originally started to break down my old program that used the ultrasonic distance measure device with the moters. It did not originally work, giving me certain errors in code that should have went through. I didnt want to waist time so I just went of the class website and copied the code we used to demonstrate in class that was based off my original code and edit it from there
+
+
+
 Code for program didnt work. found a new program
 
 Robot Wheels would not go in the right direction, Switcvhed the wires instead of rewriting the code.
