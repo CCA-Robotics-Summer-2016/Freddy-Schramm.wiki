@@ -4,9 +4,9 @@ I originally started to break down my old program that used the ultrasonic dista
 
 I had my arduino all set up with my more powerful moters. When I ran the code they did not go in the right direction. Instead of changing the code, I simply reversed the wires on the moter.
 
-The moters were going alot slower than the cheap yellow moters that came with the class
-Wheels were way to slow compaired to old moters, changed the enable pwn from 100 to 1000
+The moters were going alot slower than the cheap yellow moters that came with the class. I Checked to make sure my hardware was all connected and correct, which it was. Then I went into my code and uped the pwn speeds from 100 to 255, which ended up doing the trick
 
+I field tested the robot. I turned it on and it went straight, but as soon as an obstical came in front of it it would stop and the moters wold not change directions. I noticed that my code was alright, but my wiering was messy and unorganized. I decided to pull it apart and rebuild the robot so It's nicer and coler coded correctly.
 moters would not turn in directioons. changed delay
 
 
